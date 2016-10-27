@@ -22,7 +22,7 @@ The goal of the *second* is to provide a tool for converting and combining
 ## Roadmap ##
 
 |id|component|estimation|dates|
-|:-|:--------|:---------|:----|
+|:--|:--------|:---------|:----|
 |01|Preliminary Research|2 weeks|2016-10-17..2016-10-28|
 |02|Gathering and Compilation|1 week|2016-10-31..2016-11-04|
 |03|Digitize Crosswalk|1-2 weeks|2016-11-07..2016-11-18|
