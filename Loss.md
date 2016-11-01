@@ -11,7 +11,7 @@ There are other terms which _can_ be translated _into_ a given target,
   but which may not be able to be translated _back_ without a certain amount
   of **loss** (periwinkle->blue).
 
-## 'Loss'l-ess vs. 'Fit'-ness ##
+## 'Loss'-less vs. 'Fit'-ness ##
 
 Certain conversions, going from a high degree of specificity and precision,
   can '_fit_' into a new, less precise/rigid standard while taking a minimal
