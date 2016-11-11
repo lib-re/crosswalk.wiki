@@ -8,7 +8,7 @@ It's important, in keeping with the philosophy of the [Dublin Core](), to separa
 - allow for incomplete fulfillment of a given singular schema.
 
 These benefits are made possible through adherence to the principle of **single responsibility**
-  or the "**separation of concerns**." 
+  or the **separation of concerns**.
 
 In this instance, accessors afford a conceptual differentiation between the _standard itself_ 
   (the data format) and the standard's potential interoperability with others (the accessor methods). 
