@@ -13,7 +13,7 @@ A MASTER comprised of an archive record, a museum record, and a library catalogu
   hybridization entails that it is not itself an "actual" or "standardized" entity, but a surrogate which 
   contains authoritative information from "actual" metadata standards/schemas beneath it.
 
-## Provenance ## 
+## Provenance 
 If the MASTER record is thought of as being "created" from an amalgamation of others, it is critical to 
   maintain within it a chronology and ancestry of where each piece came from, in what encoding, and with
   what collisions. 
@@ -25,7 +25,7 @@ Inspiration for how to deal with it is (currently) coming from:
 - google docs 
 - ...
 
-## Etc. questions ## 
+## Etc. questions 
 
 - To what extent should the crosswalk permit incomplete/partial entries,
 - In a system based on translation and cross-pollination (of sorts), how does one track "base truth"
