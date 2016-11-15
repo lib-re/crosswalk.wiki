@@ -1,5 +1,7 @@
 - [Home]()
 - Overview
+  - [Introduction](Introduction)
+  - [Purpose](Purpose)
 - Design Rationale
   - [Implementation over Extension](Accessors-Over-Generic-Class)
 - Considerations
