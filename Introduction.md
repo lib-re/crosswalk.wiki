@@ -2,7 +2,7 @@
 
 | id | name | object |process v|process ^|
 |:---|:-----|:-------|:--------|:--------|
-|   I| Syntax | file   |parse|export|
+|   I| Syntax | file   |parse|serialize|
 |  II| Schema |encoding|decode|encode|
 | III|Standard|data object|understand|situate|
 |  IV|Accessible|accessible|abstract|contextualize|
