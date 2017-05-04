@@ -7,4 +7,4 @@
   - [Implementation over Extension](Accessors-Over-Generic-Class)
 - Considerations
   - [Loss-ness vs Fit-ness](Loss)
-  - [Surrogacy and Provenance](Surrogacy and Provenance)
+  - [Surrogacy and Provenance](/lib-re/crosswalk/wiki/Surrogacy-and-Provenance)
