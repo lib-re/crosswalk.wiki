@@ -21,10 +21,10 @@ The goal of the *second* is to provide a tool for converting and combining
 
 ## Roadmap ##
 
-|id|component|estimation|start|end|
-|:--|:--------|:---------|:----|:---|
-|01|Preliminary Research|2 weeks|2016-10-17|2016-10-28|
-|02|Gathering and Compilation|1 week|2016-10-31|2016-11-04|
-|03|Digitize Crosswalk|1-2 weeks|2016-11-07|2016-11-18|
-|04|Develop File Export|2-3 weeks|2016-11-21|2016-12-02|
-|05|Host or CLI|1-2 weeks|2016-12-05|2016-12-09|
+|id|component|
+|:--|:--------|
+|01|Preliminary Research|
+|02|Gathering and Compilation|
+|03|Digitize Crosswalk|
+|04|Develop File Exports|
+|05|Host or CLI|
